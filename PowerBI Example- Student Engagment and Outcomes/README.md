@@ -1,4 +1,4 @@
-# Student Engagement and Outcomes
+# Power BI Project - Student Engagement and Outcomes
 
 A Power BI dashboard looking at student engagement and outcomes. For this task, we were asked to answer the following questions:
 
